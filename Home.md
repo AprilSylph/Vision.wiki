@@ -1,3 +1,4 @@
+# About
 This theme is called Vision. It’s a tumblr theme designed for those who like the dashboard and the mobile app more than they like messing around with theme options.
 
 **Features:**
