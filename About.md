@@ -10,4 +10,4 @@ If you’ve ever installed a theme and are daunted by a wide selection of option
 - **Expansion**  
 If you like, you can embed something below your sidebar too! Just paste any embed code into the “Widget Code” section and it should pop right up. If you’re really going for a dashboard feel, why not embed one of your favourite tumblr posts? And, if you really like, you could even write a more advanced description if you’re proficient enough in HTML.
 
-If you need a rundown on the theme-specific options, head over to the [Options](../Theme-Options) page.
+If you need a rundown on the theme-specific options, head over to the [Options](Theme-Options) page.
