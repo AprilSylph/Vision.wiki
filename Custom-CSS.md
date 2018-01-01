@@ -28,6 +28,13 @@ article p a, article ul a {
 }
 ```
 
+##### Put a notice under your ask box
+```css
+#ask_form + footer .controls::before {
+    content: "Your message here";
+}
+```
+
 ##### Label tags section on posts
 ```css
 section.tags::before {
