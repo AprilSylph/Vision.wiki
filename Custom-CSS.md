@@ -7,6 +7,16 @@ Some things that users want are not covered by the default theme options, but th
 
 You can use any combination of these as long as you put each one on a new line. Also, if any of them conflict, the last one in the list will be the dominant one.
 
+##### Remove post permalinks
+```css
+.permalink {
+    display: none;
+}
+.reblog-icon {
+    margin-left: -3px;
+}
+```
+
 ##### Make all the navigation links lowercase
 ```css
 nav a {
