@@ -17,6 +17,15 @@ You can use any combination of these as long as you put each one on a new line. 
 }
 ```
 
+##### Remove reblog button on certain posts
+Example given removes reblogs on posts tagged "dont reblog".
+To use a different tag, simply replace that part of this code with your own tag, with underscores replacing spaces or other non-text characters.
+```css
+.post.dont_reblog .reblog_button {
+    display: none !important;
+}
+```
+
 ##### Make all the navigation links lowercase
 ```css
 nav a {
