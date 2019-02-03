@@ -42,7 +42,8 @@ nav a {
 
 ##### Underline links in posts
 ```css
-article p a, article ul a {
+section.body p:not(.user) a,
+section.body ul a {
     text-decoration: underline;
 }
 ```
