@@ -61,10 +61,3 @@ a.tag::before {
     content: "🏷️ ";
 }
 ```
-
-##### Stop the sidebar scrolling with the page
-```css
-aside#sidebar {
-    position: absolute;
-}
-```
