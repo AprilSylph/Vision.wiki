@@ -7,6 +7,16 @@ Some things that users want are not covered by the default theme options, but th
 
 You can use any combination of these as long as you put each one on a new line. Also, if any of them conflict, the last one in the list will be the dominant one.
 
+##### Full-width media
+```css
+:not(.npf_row) > .tmblr-full, .npf_row, .html_photoset, article.audio section.media > iframe {
+    max-width: none;
+    width: calc(100% + 30px);
+    margin-left: -15px !important;
+    margin-right: -15px !important;
+}
+```
+
 ##### Remove post permalinks
 ```css
 .permalink {
